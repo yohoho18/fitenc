@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button";
 
 export function Hero() {
   return (
-    <section className="border-b border-border bg-foreground text-background">
+    <section className="border-b border-border bg-surface">
       <div className="mx-auto flex max-w-6xl flex-col items-start gap-8 px-4 py-24 sm:px-6 lg:px-8 lg:py-32">
         <p className="text-sm font-semibold tracking-widest text-gold uppercase">
           Strength &middot; Conditioning &middot; Results
@@ -14,7 +14,7 @@ export function Hero() {
           Train harder. Build strength that lasts.
         </h1>
 
-        <p className="max-w-xl text-lg text-background/80">
+        <p className="max-w-xl text-lg text-muted-foreground">
           A results-driven training environment built for beginners,
           athletes, and everyone working to become stronger. Expert coaching,
           proven programs, and a community that pushes you forward.
@@ -31,12 +31,7 @@ export function Hero() {
               <ArrowRight />
             </Link>
           </Button>
-          <Button
-            asChild
-            size="lg"
-            variant="outline"
-            className="border-background/30 bg-transparent text-background hover:bg-background/10 hover:text-background"
-          >
+          <Button asChild size="lg" variant="outline">
             <Link href="#contact">Contact Us</Link>
           </Button>
         </div>

@@ -27,7 +27,7 @@ const REASONS = [
 
 export function WhyChooseUs() {
   return (
-    <section className="border-b border-border bg-foreground text-background">
+    <section className="border-b border-border bg-surface">
       <div className="mx-auto max-w-6xl px-4 py-24 sm:px-6 lg:px-8">
         <div className="flex flex-col gap-4">
           <p className="text-sm font-semibold tracking-widest text-gold uppercase">
@@ -44,7 +44,7 @@ export function WhyChooseUs() {
               <span className="text-3xl font-bold text-gold">{number}</span>
               <div className="flex flex-col gap-2">
                 <h3 className="text-lg font-semibold">{title}</h3>
-                <p className="text-sm text-background/70">{description}</p>
+                <p className="text-sm text-muted-foreground">{description}</p>
               </div>
             </div>
           ))}
