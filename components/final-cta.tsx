@@ -13,16 +13,26 @@ export function FinalCta() {
           Enroll today and see what Encore Fitness training feels like. No
           pressure, no long-term contract required.
         </p>
-        <Button
-          asChild
-          size="lg"
-          className="bg-gold-foreground text-gold hover:bg-gold-foreground/90"
-        >
-          <Link href="#membership">
-            Enroll Now
-            <ArrowRight />
-          </Link>
-        </Button>
+        <div className="flex flex-col gap-4 sm:flex-row">
+          <Button
+            asChild
+            size="lg"
+            className="h-12 px-6 bg-gold-foreground text-base text-gold hover:bg-gold-foreground/90"
+          >
+            <Link href="#membership">
+              Enroll Now
+              <ArrowRight />
+            </Link>
+          </Button>
+          <Button
+            asChild
+            size="lg"
+            variant="outline"
+            className="h-12 px-6 border-gold-foreground/40 bg-transparent text-base text-gold-foreground hover:bg-gold-foreground/10 hover:text-gold-foreground"
+          >
+            <Link href="#free-trial">Book a Free Trial</Link>
+          </Button>
+        </div>
       </div>
     </section>
   );

@@ -2,11 +2,14 @@ import Image from "next/image";
 import Link from "next/link";
 
 const QUICK_LINKS = [
-  { label: "About", href: "#about" },
-  { label: "Programs", href: "#programs" },
-  { label: "Membership", href: "#membership" },
-  { label: "Facilities", href: "#facilities" },
-  { label: "Contact", href: "#contact" },
+  { label: "About", href: "/#about" },
+  { label: "Programs", href: "/#programs" },
+  { label: "Coaches", href: "/#trainers" },
+  { label: "Membership", href: "/#membership" },
+  { label: "Free Trial", href: "/#free-trial" },
+  { label: "BMI Calculator", href: "/#bmi" },
+  { label: "Gallery", href: "/gallery" },
+  { label: "Contact", href: "/#contact" },
 ];
 
 const CONTACT_LINES = [
@@ -23,7 +26,7 @@ export function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="bg-foreground text-background">
+    <footer className="bg-foreground pb-16 text-background md:pb-0">
       <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-10 sm:grid-cols-3">
           <div className="flex flex-col gap-4">

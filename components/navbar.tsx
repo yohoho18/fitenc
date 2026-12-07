@@ -7,11 +7,13 @@ import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 const NAV_LINKS = [
-  { label: "About", href: "#about" },
-  { label: "Programs", href: "#programs" },
-  { label: "Membership", href: "#membership" },
-  { label: "Facilities", href: "#facilities" },
-  { label: "Contact", href: "#contact" },
+  { label: "About", href: "/#about" },
+  { label: "Programs", href: "/#programs" },
+  { label: "Coaches", href: "/#trainers" },
+  { label: "Membership", href: "/#membership" },
+  { label: "Free Trial", href: "/#free-trial" },
+  { label: "Gallery", href: "/gallery" },
+  { label: "Contact", href: "/#contact" },
 ];
 
 export function Navbar() {
@@ -38,7 +40,7 @@ export function Navbar() {
           </span>
         </Link>
 
-        <nav className="hidden items-center gap-8 md:flex">
+        <nav className="hidden items-center gap-6 lg:flex">
           {NAV_LINKS.map((link) => (
             <Link
               key={link.href}
@@ -50,19 +52,19 @@ export function Navbar() {
           ))}
         </nav>
 
-        <div className="hidden md:block">
+        <div className="hidden lg:block">
           <Button
             asChild
             size="lg"
             className="bg-gold text-gold-foreground hover:bg-gold/90"
           >
-            <Link href="#membership">Enroll Now</Link>
+            <Link href="/#membership">Enroll Now</Link>
           </Button>
         </div>
 
         <button
           type="button"
-          className="inline-flex items-center justify-center p-2 md:hidden"
+          className="inline-flex items-center justify-center p-2 lg:hidden"
           aria-label={isOpen ? "Close menu" : "Open menu"}
           aria-expanded={isOpen}
           onClick={() => setIsOpen((prev) => !prev)}
@@ -72,7 +74,7 @@ export function Navbar() {
       </div>
 
       {isOpen && (
-        <nav className="border-t border-white/10 bg-[#06070a] md:hidden">
+        <nav className="border-t border-white/10 bg-[#06070a] lg:hidden">
           <div className="mx-auto flex max-w-6xl flex-col gap-1 px-4 py-4 sm:px-6">
             {NAV_LINKS.map((link) => (
               <Link
@@ -89,7 +91,7 @@ export function Navbar() {
               size="lg"
               className="mt-2 bg-gold text-gold-foreground hover:bg-gold/90"
             >
-              <Link href="#membership" onClick={() => setIsOpen(false)}>
+              <Link href="/#membership" onClick={() => setIsOpen(false)}>
                 Enroll Now
               </Link>
             </Button>
